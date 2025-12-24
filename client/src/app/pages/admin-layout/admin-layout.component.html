@@ -1,0 +1,50 @@
+<div class="admin-shell">
+
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="sidebar" [class.open]="isSidebarOpen">
+        <div class="sidebar-header">
+            <h2>Admin</h2>
+
+            <!-- Close button (mobile only) -->
+            <button class="close-btn" (click)="closeSidebar()">✕</button>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a routerLink="/admin/dashboard" routerLinkActive="active" (click)="closeSidebar()">
+                Dashboard
+            </a>
+
+            <a routerLink="/admin/users" routerLinkActive="active" (click)="closeSidebar()">
+                User Management
+            </a>
+        </nav>
+    </aside>
+
+    <!-- ===== OVERLAY (mobile only) ===== -->
+    <div class="overlay" *ngIf="isSidebarOpen" (click)="closeSidebar()">
+    </div>
+
+    <!-- ===== MAIN AREA ===== -->
+    <div class="main">
+
+        <!-- ===== TOPBAR ===== -->
+        <header class="topbar">
+            <!-- Menu button (mobile only) -->
+            <button class="menu-btn" type="button" (click)="toggleSidebar()" aria-label="Open menu">
+                <span class="material-icons">menu</span>
+            </button>
+
+            <h1 class="topbar-title">Admin Dashboard</h1>
+
+            <button class="logout-btn" (click)="logout()">Logout</button>
+        </header>
+
+
+        <!-- ===== PAGE CONTENT ===== -->
+        <main class="content">
+            <!-- Dashboard / User Management loads here -->
+            <router-outlet></router-outlet>
+        </main>
+
+    </div>
+</div>

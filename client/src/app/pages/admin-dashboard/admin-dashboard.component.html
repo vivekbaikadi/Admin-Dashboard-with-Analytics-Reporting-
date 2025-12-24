@@ -1,0 +1,41 @@
+<h2>Analytics Overview</h2>
+
+<div *ngIf="loading">Loading analytics...</div>
+
+<!-- CARDS -->
+<div class="cards" *ngIf="!loading">
+  <div class="card">
+    <h3>Total Users</h3>
+    <p>{{ totalUsers }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Active Users</h3>
+    <p>{{ activeUsers }}</p>
+  </div>
+
+  <div class="card">
+    <h3>Today Signups</h3>
+    <p>{{ todaySignups }}</p>
+  </div>
+</div>
+
+<!-- CHART -->
+<div class="chart-container">
+  <canvas #analyticsCanvas></canvas>
+</div>
+
+<!-- REPORT -->
+<div class="report-section">
+  <h3>Analytics Report</h3>
+  <p><b>Generated:</b> {{ reportGeneratedAt }}</p>
+
+  <ul>
+    <li>Total Users: {{ totalUsers }}</li>
+    <li>Active Users: {{ activeUsers }}</li>
+    <li>Blocked Users: {{ totalUsers - activeUsers }}</li>
+    <li>Today Signups: {{ todaySignups }}</li>
+  </ul>
+
+  <button (click)="downloadReport()">Download Report</button>
+</div>

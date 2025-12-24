@@ -1,0 +1,11 @@
+<div class="container">
+  <h1>Admin Dashboard System</h1>
+
+  <div class="actions">
+    <button routerLink="/users-login">User Login</button>
+    <button routerLink="/users-signup">User Signup</button>
+    <button routerLink="/users-login" [queryParams]="{ mode: 'admin' }">
+      Admin Login
+    </button>
+  </div>
+</div>

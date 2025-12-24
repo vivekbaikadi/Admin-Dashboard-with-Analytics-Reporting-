@@ -1,0 +1,140 @@
+
+/* TITLE */
+.user-management-container h1 {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+/* SUMMARY CARDS */
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.summary-card p {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 8px 0 0;
+}
+
+.summary-card.active {
+  border-left: 6px solid #16a34a;
+}
+
+.summary-card.blocked {
+  border-left: 6px solid #dc2626;
+}
+
+/* FILTERS */
+.filters {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.filters input,
+.filters select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  min-width: 220px;
+}
+
+/* LOADING */
+.loading {
+  text-align: center;
+  font-weight: 500;
+  margin-top: 20px;
+}
+
+/* TABLE */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+thead {
+  background: #f4f6f8;
+}
+
+th, td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:hover {
+  background: #f9fafc;
+}
+
+/* STATUS */
+.status {
+  font-weight: 600;
+}
+
+.status.active {
+  color: #16a34a;
+}
+
+.status.blocked {
+  color: #dc2626;
+}
+
+/* BUTTONS */
+.action-btn {
+  padding: 6px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.action-btn.block {
+  background: #ef4444;
+  color: white;
+}
+
+.action-btn.activate {
+  background: #22c55e;
+  color: white;
+}
+
+.action-btn:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  th, td {
+    font-size: 14px;
+  }
+
+  .summary-card p {
+    font-size: 24px;
+  }
+}

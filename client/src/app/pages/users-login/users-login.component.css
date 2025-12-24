@@ -1,0 +1,75 @@
+/* PAGE CENTERING */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+  padding: 16px;
+}
+
+/* CARD */
+.login-form {
+  background: #ffffff;
+  padding: 32px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* TITLE */
+.login-container h2 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* INPUTS */
+.login-form input {
+  width: 100%;
+  padding: 12px 5px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 15px;
+  transition: border-color 0.2s;
+}
+
+.login-form input:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+/* BUTTON */
+.login-form button {
+  width: 100%;
+  padding: 12px;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-form button:hover {
+  background: #1d4ed8;
+}
+
+/* ERROR */
+.error {
+  margin-top: 12px;
+  text-align: center;
+  font-size: 14px;
+  color: #dc2626;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .login-form {
+    padding: 24px;
+  }
+}

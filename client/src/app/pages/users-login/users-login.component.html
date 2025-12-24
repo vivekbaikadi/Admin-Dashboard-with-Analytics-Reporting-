@@ -1,0 +1,27 @@
+<div class="login-container">
+  <h2>{{ isAdmin ? 'Admin Login' : 'User Login' }}</h2>
+
+  <form (ngSubmit)="login()" class="login-form">
+    <input
+      type="email"
+      [(ngModel)]="email"
+      name="email"
+      placeholder="Email"
+      required
+    />
+
+    <input
+      type="password"
+      [(ngModel)]="password"
+      name="password"
+      placeholder="Password"
+      required
+    />
+
+    <button type="submit">
+      {{ isAdmin ? 'Login as Admin' : 'Login as User' }}
+    </button>
+
+    <p class="error" *ngIf="error">{{ error }}</p>
+  </form>
+</div>

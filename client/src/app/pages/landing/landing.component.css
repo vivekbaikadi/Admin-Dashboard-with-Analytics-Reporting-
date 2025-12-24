@@ -1,0 +1,23 @@
+.container {
+  height: 100vh;                 /* full viewport height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;       /* vertical center */
+  align-items: center;           /* horizontal center */
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  flex-wrap: wrap;               /* responsive on mobile */
+  justify-content: center;
+}
+
+.actions button {
+  padding: 12px 24px;
+  font-size: 16px;
+  cursor: pointer;
+}
+

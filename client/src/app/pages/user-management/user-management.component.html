@@ -1,0 +1,77 @@
+<h2>User Management</h2>
+
+<!-- 📊 Summary -->
+<div class="summary">
+  <div class="summary-card">
+    <h3>Total Users</h3>
+    <p>{{ totalUsers }}</p>
+  </div>
+
+  <div class="summary-card active">
+    <h3>Active Users</h3>
+    <p>{{ activeUsers }}</p>
+  </div>
+
+  <div class="summary-card blocked">
+    <h3>Blocked Users</h3>
+    <p>{{ blockedUsers }}</p>
+  </div>
+</div>
+
+<!-- 🔍 Filters -->
+<div class="filters">
+  <input
+    type="text"
+    placeholder="Search by name or email"
+    [(ngModel)]="searchTerm"
+    (input)="applyFilters()"
+  />
+
+  <select [(ngModel)]="statusFilter" (change)="applyFilters()">
+    <option value="ALL">All</option>
+    <option value="ACTIVE">Active</option>
+    <option value="BLOCKED">Blocked</option>
+  </select>
+</div>
+
+<div *ngIf="loading" class="loading">
+  Loading users...
+</div>
+
+<!-- 📋 Table -->
+<div class="table-wrapper" *ngIf="!loading">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr *ngFor="let user of filteredUsers">
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>
+          <span
+            class="status"
+            [class.active]="user.isActive"
+            [class.blocked]="!user.isActive">
+            {{ user.isActive ? 'Active' : 'Blocked' }}
+          </span>
+        </td>
+        <td>
+          <button
+            class="action-btn"
+            [class.block]="user.isActive"
+            [class.activate]="!user.isActive"
+            (click)="toggleStatus(user._id)">
+            {{ user.isActive ? 'Block' : 'Activate' }}
+          </button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

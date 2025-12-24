@@ -1,0 +1,35 @@
+<div class="signup-container">
+  <mat-card class="signup-card">
+
+    <h2>User Signup</h2>
+
+    <form [formGroup]="signupForm" (ngSubmit)="onSubmit()">
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Name</mat-label>
+        <input matInput formControlName="name">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Email</mat-label>
+        <input matInput formControlName="email">
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Password</mat-label>
+        <input matInput type="password" formControlName="password">
+      </mat-form-field>
+
+      <button
+        mat-raised-button
+        color="primary"
+        class="full-width submit-btn"
+        type="submit"
+        [disabled]="signupForm.invalid">
+        Sign Up
+      </button>
+
+    </form>
+
+  </mat-card>
+</div>

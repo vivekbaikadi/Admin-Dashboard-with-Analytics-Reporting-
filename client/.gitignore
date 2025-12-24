@@ -1,0 +1,46 @@
+# ==============================
+# Angular / Node
+# ==============================
+node_modules/
+dist/
+.angular/
+.cache/
+out-tsc/
+
+# ==============================
+# Environment files
+# ==============================
+src/environments/
+!src/environments/environment.example.ts
+
+# ==============================
+# Logs
+# ==============================
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+
+# ==============================
+# Coverage
+# ==============================
+coverage/
+
+# ==============================
+# IDE / Editor
+# ==============================
+.vscode/
+.idea/
+.history/
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Misc
+# ==============================
+tmp/
+.sass-cache/

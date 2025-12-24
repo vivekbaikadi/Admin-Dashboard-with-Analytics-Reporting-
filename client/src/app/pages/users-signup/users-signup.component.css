@@ -1,0 +1,39 @@
+/* PAGE CENTER */
+.signup-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f4f6f8;
+  padding: 16px;
+}
+
+/* CARD */
+.signup-card {
+  width: 100%;
+  max-width: 380px;
+  padding: 24px;
+  text-align: center;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+/* FORM */
+.full-width {
+  width: 100%;
+  margin-top: 12px;
+}
+
+/* BUTTON */
+.submit-btn {
+  margin-top: 20px;
+  padding: 10px;
+  font-size: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+  .signup-card {
+    padding: 20px;
+  }
+}
