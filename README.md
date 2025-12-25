@@ -167,6 +167,16 @@ export const environment = {
 
 📌 A template file environment.example.ts is provided in the repository.
 
+## 🔑 Default Admin Credentials (For Evaluation)
+
+To access the **Admin Dashboard**, please use the following default admin credentials:
+
+- **Email:** admin@example.com  
+- **Password:** admin123
+
+📌 These credentials are created using the `createAdmin.js` script during initial setup.  
+📌 This is a **test admin account** provided only for evaluation purposes.
+
 
 ## 🔐 Authentication Flow
 
